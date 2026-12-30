@@ -784,22 +784,12 @@ body.lightbox-open { overflow: hidden; }
 }
 
 /* ==========================================================================
-   v3 추가: 엑소좀·창상관리 · 기본 진료 비용 · 보유 장비 · 5종 가이드
+   v3 추가: 엑소좀·창상관리 · 기본 진료 비용 · 보유 장비 · 6종 가이드
    ========================================================================== */
 
-/* ---------- Guide hub: 5종 ---------- */
+/* ---------- Guide hub: 6종 (3열 × 2행) ---------- */
 @media (min-width: 560px) { .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 860px) { .guide-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 1040px) {
-  .guide-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-  .guide-card { padding: 20px 16px; gap: 8px; }
-  .guide-top { gap: 6px; }
-  .guide-emoji { width: 44px; height: 44px; border-radius: 14px; font-size: 1.4rem; }
-  .guide-count { padding: 4px 9px; font-size: 0.76rem; }
-  .guide-count b { font-size: 0.98rem; }
-  .guide-name { font-size: 1.22rem; }
-  .guide-desc { font-size: 0.86rem; }
-}
 
 /* ---------- Header nav: 8개 항목 ---------- */
 @media (min-width: 760px) { .site-nav a { padding: 8px 8px; font-size: 0.86rem; } .header-inner { gap: 10px; } }
