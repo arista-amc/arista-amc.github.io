@@ -1037,3 +1037,8 @@ body.lightbox-open { overflow: hidden; }
   .faq-item summary .species-tag { margin-left: 42px; }
   .faq-item summary::after { order: 2; }
 }
+
+/* 거북이 가이드: 모바일·태블릿에서는 종 필터로 툴바가 길어져 본문을 가리지 않도록 고정 해제 */
+@media (max-width: 999px) {
+  body[data-guide="turtle"] .guide-tools { position: static; }
+}
