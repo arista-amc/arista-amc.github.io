@@ -1042,3 +1042,6 @@ body.lightbox-open { overflow: hidden; }
 @media (max-width: 999px) {
   body[data-guide="turtle"] .guide-tools { position: static; }
 }
+@media (min-width: 760px) {
+  body[data-guide="turtle"] .guide-tabs { flex-wrap: wrap; }
+}
