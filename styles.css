@@ -602,6 +602,10 @@ body { padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }
 .disclaimer .disc-icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #fff; border: 1.5px solid var(--warn-line); font-weight: 800; font-size: 0.85rem; }
 .disclaimer a { color: var(--warn-ink); font-weight: 800; }
 
+.guide-note-fold { margin-top: 16px; max-width: 860px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); padding: 0 18px; }
+.guide-note-fold > summary { cursor: pointer; padding: 12px 0; font-size: 0.93rem; font-weight: 700; color: var(--ink-2); }
+.guide-note-fold > summary::marker { color: var(--burgundy-700); }
+.guide-note-fold > .guide-note-body { margin: 0; padding: 0 0 14px; font-size: 0.93rem; line-height: 1.7; color: var(--ink-2); }
 .guide-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 14px 0 2px; scrollbar-width: none; }
 .guide-tabs::-webkit-scrollbar { display: none; }
 .guide-tab {
@@ -1044,7 +1048,9 @@ body.lightbox-open { overflow: hidden; }
   body[data-guide="squirrel"] .guide-tools,
   body[data-guide="raccoon"] .guide-tools,
   body[data-guide="fennec"] .guide-tools,
-  body[data-guide="pygmy"] .guide-tools { position: static; }
+  body[data-guide="pygmy"] .guide-tools,
+  body[data-guide="gerbil"] .guide-tools,
+  body[data-guide="sugarglider"] .guide-tools { position: static; }
 }
 @media (min-width: 760px) {
   .guide-tabs { flex-wrap: wrap; }
