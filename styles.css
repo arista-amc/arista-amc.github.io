@@ -1040,8 +1040,12 @@ body.lightbox-open { overflow: hidden; }
 
 /* 거북이 가이드: 모바일·태블릿에서는 종 필터로 툴바가 길어져 본문을 가리지 않도록 고정 해제 */
 @media (max-width: 999px) {
-  body[data-guide="turtle"] .guide-tools { position: static; }
+  body[data-guide="turtle"] .guide-tools,
+  body[data-guide="squirrel"] .guide-tools,
+  body[data-guide="raccoon"] .guide-tools,
+  body[data-guide="fennec"] .guide-tools,
+  body[data-guide="pygmy"] .guide-tools { position: static; }
 }
 @media (min-width: 760px) {
-  body[data-guide="turtle"] .guide-tabs { flex-wrap: wrap; }
+  .guide-tabs { flex-wrap: wrap; }
 }
